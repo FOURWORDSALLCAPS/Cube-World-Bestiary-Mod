@@ -16,8 +16,12 @@ void Mod::Initialize() {
 }
 
 void Mod::OnGameTick(cube::Game* game) {
-    if (!game || !bestiary) return;
+    if (!game || !bestiary) {
+        return;
+    }
     cube::Creature* player = game->GetPlayer();
-    if (!player) return;
+    if (!player) {
+        return;
+    }
     bestiary->Update(game, player);
 }

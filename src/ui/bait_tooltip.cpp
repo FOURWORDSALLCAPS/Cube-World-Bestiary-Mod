@@ -7,9 +7,9 @@
 namespace {
 
 constexpr size_t kFarJmpSize = 14;
-// Steam lists pet food as 21; older dumps used 20. Accept both until a session pins one.
-constexpr char kPetFoodCategoryA = 20;
-constexpr char kPetFoodCategoryB = 21;
+// Steam 1.0: 21 = pet food, 20 = pet cage item. Do not treat 20 as food
+// (that produced labels like "Pet: Sheep (Sheep)" on owned pets).
+constexpr char kPetFoodCategory = 21;
 
 using GenerateItemNameFn = std::wstring* (*)(cube::Speech* speech, std::wstring* out, cube::Item* item);
 
@@ -21,7 +21,7 @@ bool IsPetFood(const cube::Item* item) {
     if (!item) {
         return false;
     }
-    return item->category == kPetFoodCategoryA || item->category == kPetFoodCategoryB;
+    return item->category == kPetFoodCategory;
 }
 
 bool AlreadyAnnotated(const std::wstring& label, const std::wstring& creatureName) {
