@@ -1,7 +1,10 @@
 #include "bestiary_system.h"
 
+#include "../ui/bait_tooltip.h"
+
 void BestiarySystem::Initialize() {
-    // No patch until the site that accepts a bait is known.
+    // Name rewrite happens inside GenerateItemName. Do not edit item_identifier_map.
+    InstallBaitNameHook();
 }
 
 void BestiarySystem::Update(cube::Game* /*game*/, cube::Creature* /*player*/) {

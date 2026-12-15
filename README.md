@@ -4,7 +4,11 @@ A mod for Cube World that will list which bait tames which pet.
 
 **Target game:** Cube World Steam **1.0.0-1**. Any hardcoded address added later assumes that build.
 
-The catalog is empty. Loading the mod does not change taming, pets, or items. Rows are added only after a creature race and an item id are both read in game.
+The catalog is empty, and loading the mod does not change which bait is accepted. Bait display names gain a same-line suffix with the creature that food is for, for example `Cotton Candy (Sheep)`, by hooking the game's item-name builder. The dictionary keys in `item_identifier_map` are left alone. Rows are added to the catalog only after a creature race and an item id are both read in game.
+
+![Pets tab with bait names and creature suffixes](media/pets-tab.png)
+
+![Bait hover preview showing Cotton Candy (Sheep)](media/bait-hover.png)
 
 ## Installing
 
@@ -16,12 +20,12 @@ The catalog is empty. Loading the mod does not change taming, pets, or items. Ro
 ## Building
 
 1. `git submodule update --init` so `CWSDK/` is present
-2. Open this folder in Visual Studio (2019 or newer, with Clang/LLVM)
-3. Configuration **`x64-Clang-Release`**
+2. In Visual Studio use **Open Folder** on this repo root (the folder that contains `CMakeLists.txt` and `src/`), not on `CWSDK/`
+3. Configuration **`x64-Clang-Release`** (`clang_cl_x64_x64`)
 4. Build. The DLL is `out/build/x64-Clang-Release/BestiaryMod-v0.0.1.dll`
 
 ## What the code holds
 
 - `BaitCatalog` looks up a creature race or an item. With no rows, every lookup misses.
-- `BestiarySystem` is the tick where a later check will watch an item used on a creature.
+- `BestiarySystem` installs a `GenerateItemName` hook so bait labels keep their normal name and gain a creature suffix. It does not watch a bait being used yet.
 - The equipped pet lives on `cube::Equipment::pet`. Summoning a pet is interaction type `CallPet`. The function that accepts a bait is not known yet.

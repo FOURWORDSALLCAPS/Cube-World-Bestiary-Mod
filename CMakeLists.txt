@@ -5,5 +5,6 @@ add_library(BestiaryMod-v0.0.1 SHARED
 "main.cpp"
 "src/mod.cpp"
 "src/catalog/bait_catalog.cpp"
-"src/systems/bestiary_system.cpp")
+"src/systems/bestiary_system.cpp"
+"src/ui/bait_tooltip.cpp")
 target_link_libraries(BestiaryMod-v0.0.1 LINK_PUBLIC CWSDK)
