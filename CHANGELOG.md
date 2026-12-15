@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Toolchain: CWSDK **7.3** ([gijsgroenewegen/CWSDK](https://github.com/gijsgroenewegen/CWSDK) `@4709b77`) and Mod Launcher **`1.0.0-1_7_3`** (replace older `CubeModLoader.fip`)
 
 ## [0.0.1] - 2026-12-15
 - Adding mod

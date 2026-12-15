@@ -12,7 +12,7 @@ The catalog is empty, and loading the mod does not change which bait is accepted
 
 ## Installing
 
-1. Install [Cube World Mod Launcher](https://github.com/ChrisMiuchiz/Cube-World-Mod-Launcher)
+1. Install [Cube World Mod Launcher `1.0.0-1_7_3`](https://github.com/gijsgroenewegen/Cube-World-Mod-Launcher/releases/tag/1.0.0-1_7_3) (`CubeModLoader.fip` next to `cubeworld.exe`)
 2. Build this repo (below), or take `BestiaryMod-v0.0.1.dll` from a release once one exists
 3. Place the `.dll` in the `Mods` folder next to `cubeworld.exe`
 4. Launch the game and accept mods
