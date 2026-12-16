@@ -16,7 +16,7 @@ The catalog is empty, and loading the mod does not change which bait is accepted
 ## Installing
 
 1. Install [Cube World Mod Launcher `1.0.0-1_7_3`](https://github.com/gijsgroenewegen/Cube-World-Mod-Launcher/releases/tag/1.0.0-1_7_3) (`CubeModLoader.fip` next to `cubeworld.exe`)
-2. Build this repo (below), or take `BestiaryMod-v0.0.1.dll` from a release once one exists
+2. Build this repo (below), or take `BestiaryMod-v0.1.0.dll` from a [release](https://github.com/FOURWORDSALLCAPS/Cube-World-Bestiary-Mod/releases)
 3. Place the `.dll` in the `Mods` folder next to `cubeworld.exe`
 4. Launch the game and accept mods
 
@@ -25,7 +25,7 @@ The catalog is empty, and loading the mod does not change which bait is accepted
 1. `git submodule update --init` so `CWSDK/` is present
 2. In Visual Studio use **Open Folder** on this repo root (the folder that contains `CMakeLists.txt` and `src/`), not on `CWSDK/`
 3. Configuration **`x64-Clang-Release`** (`clang_cl_x64_x64`)
-4. Build. The DLL is `out/build/x64-Clang-Release/BestiaryMod-v0.0.1.dll`
+4. Build. The DLL is `out/build/x64-Clang-Release/BestiaryMod-v0.1.0.dll`
 
 ## What the code holds
 

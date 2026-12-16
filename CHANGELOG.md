@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.0] - 2026-12-16
 - Toolchain: CWSDK **7.3** ([gijsgroenewegen/CWSDK](https://github.com/gijsgroenewegen/CWSDK) `@4709b77`) and Mod Launcher **`1.0.0-1_7_3`** (replace older `CubeModLoader.fip`)
 - Pet-food name suffix only for category `21` (category `20` is the pet cage item)
 - Creature Item double-draw rolled back: `20` is always the cage mesh; Draw-time Translate shrunk the Pets panel
